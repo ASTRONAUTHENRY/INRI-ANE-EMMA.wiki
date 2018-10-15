@@ -1,4 +1,4 @@
-Welcome to the INRI-ANE-EMMA wiki!
+INRI AND EMMA
 
 
 
